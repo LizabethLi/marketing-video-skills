@@ -6,7 +6,7 @@ Plan, produce and review product videos with six Agent Skills. Start with a URL,
 
 ![Twelve sampled frames from a product video demonstrating equations, diagrams, syntax highlighting, and article previews](examples/markdown-to-wechat/final-contact-sheet.jpg)
 
-The included Markdown to WeChat case follows one technical article through a 47-second launch video. It includes the original 75-second brief, sample inputs, a reconstructed final timeline, captions, sampled frames and QA records. The original film and full rendering project are excluded.
+The [47-second Markdown to WeChat example](examples/markdown-to-wechat/case-study.md) uses one technical article to demonstrate equations, Mermaid diagrams and code. The [brief](examples/markdown-to-wechat/production-brief.md) and [timeline](examples/markdown-to-wechat/timeline.json) reflect the finished video. The example includes sample inputs, captions, frame samples and QA records. The original MP4 and full rendering project are excluded.
 
 ## Install
 
@@ -30,7 +30,7 @@ Mark which actions still need verification. Deliver the brief, timeline,
 asset manifest, narration, demo and execution prompt. Stop before rendering.
 ```
 
-For a complete production, replace the placeholders in this prompt.
+For a complete production, replace the placeholders and set your target duration. The agent plans the shots to fit that duration from the start.
 
 ```text
 Use $marketing-video-pipeline to produce a 30-second video for [URL or repo].

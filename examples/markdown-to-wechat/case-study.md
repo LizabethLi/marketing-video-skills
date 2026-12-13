@@ -1,46 +1,37 @@
-# Golden Example：Markdown to WeChat · 47 秒 Mix 2
+# Markdown to WeChat · 47 秒产品演示
 
-## 资料依据与范围
+一篇讲解 Attention 的 Markdown 文章，排成公众号图文后，公式、流程图和代码还能看清吗？这支短片用同一篇文章展示三种排版结果，最后让观众扫码试用。
 
-- 聊天记录的版本变化：原 75 秒中文方案→75 秒英文旁白→保留功能压至 47 秒→新增音乐→音乐音量提升。提取的对话有部分截断，不能声称获得逐字完整聊天。
-- 已获取并检查最终 MP4 `markdown-to-wechat-47s-mix2.en.mp4` 和最终工程 `markdown-to-wechat-47s-mix2-source.zip`。直接抽取最终文件 12 帧（`final-contact-sheet.jpg`），用 ffprobe/FFmpeg 验证时长、规格、音频响度；阅读源工程 README、采集、分镜、时间轴、配音、混音、复用及校验代码。没有独立完整播放并主观听评。早期版本的流/分轨相等性来自原工程 verification，不是本次逐个文件独立对比。
-- `original-production-brief.md` 是原 75 秒脚本；`timeline.json` 从实际最终 `src/timeline.py` 重建，保留帧级时间轴、18 段配音和 20 个字幕 cue；场景目标和证据说明为本次提炼。`narration.md`、`captions.en.srt`、`demo/`、`original-verification.txt` 来自原工程。没有把原 MP4 或完整素材工程重新打包。
+[制作简报](production-brief.md) · [逐帧时间轴](timeline.json) · [英文旁白](narration.md) · [英文字幕](captions.en.srt)
 
-## 策略与视觉
+![从公式、流程图和代码到复制预览与片尾二维码的 12 张成片抽帧](final-contact-sheet.jpg)
 
-主推 Markdown to WeChat，不平均展示全部发布渠道；技术写作人群的三种表达语言：Math、Diagrams、Code。使用同一篇 Attention 演示文章贯穿全片，真实输出是主要证据。开场直接展示结果，3 秒产品亮相。深紫色底、浅色真实内容卡片、大标题、源→结果运动及局部放大。抽帧可见公式特写、多行公式与矩阵、Mermaid 源码及工作流、带语法高亮代码、主题色、复制状态、其他渠道、二维码尾板。
+## 9 个镜头怎么安排
 
-| Scene | 75s 原 brief | 47s 终版 | 变化 |
-|---|---:|---:|---|
-| Hook | 5 | 3 | 三个结果开门见山 |
-| Reveal | 7 | 4 | 压缩痛点与亮相 |
-| Math | 15 | 11 | 保留多类公式证据 |
-| Mermaid | 13 | 8 | 保留模型图与 Agent workflow |
-| Code | 10 | 6 | 展示实际高亮代码 |
-| Style | 10 | 5 | 模板/品牌色/英文内容压缩合并 |
-| WeChat proof | 7 | 3 | 真实复制/预览，未声称已发布 |
-| Channels | 4 | 3 | 三平台并排 |
-| End | 4 | 4 | 保持 CTA 停留 |
-| 合计 | 75 | 47 | 缩短 37.3%；核心三段占比 50.7%→53.2% |
+| 时间 | 镜头 | 观众看到什么 |
+|---|---|---|
+| 0–3 秒 | 开场 | 公式、图表、代码三个特写，分别对应 Math、Diagrams、Code。 |
+| 3–7 秒 | 产品亮相 | 编辑器和预览区同屏，出现产品名 Markdown to WeChat。 |
+| 7–18 秒 | 数学公式 | 从 LaTeX 源码切到排版结果，放大分式、多行等式和矩阵。 |
+| 18–26 秒 | Mermaid 图表 | 从文本生成 Attention 计算图，再展示 Agent 工作流。 |
+| 26–32 秒 | Python 代码 | 放大同篇文章的代码块，展示函数、缩进和语法高亮。 |
+| 32–37 秒 | 排版风格 | 切换模板和品牌色，展示英文版文章。 |
+| 37–40 秒 | 预览与复制 | 预览公众号排版，点击复制，显示复制成功。 |
+| 40–43 秒 | 其他渠道 | 并排展示 Substack、LinkedIn 和 X 的本地预览。 |
+| 43–47 秒 | 扫码体验 | 产品名、网址和二维码保持静止，留出扫码时间。 |
 
-## 实际执行工程（不是指定唯一工具）
+三个核心演示共用 25 秒。公式镜头最长，因为观众要先看懂源码和排版结果的对应关系，再看多个公式如何对齐。代码镜头只需让观众看清缩进和高亮，6 秒就能展示这两个细节。
 
-Playwright/Chromium → pinned build 静态重放（产品原代码与样式不改动）→ MathJax/Mermaid/highlight.js 真实渲染 → 2× UI、3× 文章/编辑区、5× 公式截图 → Skia 逐帧合成 → FFmpeg。页面就绪检查包括 8 个 MathJax SVG、2 个 Mermaid 图、代码关键词高亮、无公式错误、字体等。记录 commit、依赖散列、元素几何、真实复制状态与剪贴板格式。原工程采用 Python/Skia，而不是初稿建议的 Remotion。说明 Skill 应约束质量与真实性，不锁定具体框架。
+## 如何取材
 
-项目拆分：`scripts/capture.py`（取材），`src/art.py`（画布、字体、遮罩、曲线、相机），`src/scenes.py`（九镜），`src/timeline.py`（统一时间轴及实际 WAV 时长），`src/render.py`（逐帧管道、单帧/镜头/区间预览），`scripts/production.py`（精确区间并行渲染），`scripts/voices.py`、`src/english.py`（配音），`src/score.py`、`src/sound.py`（配乐、混音），`scripts/remix.py`（保留视频流替换音轨），`scripts/check.py`（元数据、解码、QR、字幕、技术内容一致性）。默认随工程冻结素材可离线复渲染，重新取材和 TTS 则需对应环境；本次没有重新跑全套工程。
+把[中文文章](demo/demo.zh.md)加载到产品中，核对渲染结果，再用[英文文章](demo/demo.en.md)展示另一种语言的排版。两份输入都随示例提供。英文内容已提前准备，画面没有演示在线翻译。
 
-## 英文配音 / 47 秒剪辑
+本片用 Playwright 和 Chromium 打开固定版本的产品，等到 8 个公式、2 张 Mermaid 图和代码高亮就绪，再分别截取界面、文章和公式。制作时用 Skia 合成画面、FFmpeg 编码。配音分为 18 段，按实际录音时间编排 20 条字幕。音乐在数学段减少鼓点，进入代码段后加入短促的打击乐。
 
-Kokoro-82M v1.0 + sherpa-onnx，原工程记录美式女声 af_heart。18 句独立 WAV，术语词典（LaTeX、WeChat、LinkedIn 等），书面文字保留正式拼写，口语发音覆盖，按句微调读速及停顿。根据实际音频长度生成 20 个 SRT cues；英文旁白/字幕不意味着产品 UI 已英文化。英文演示文章是离线翻译，公式/图/代码保持不变。最终字幕见实际 SRT。
+[素材清单](asset-manifest.json)记录了各镜头的依据。复制镜头验证到产品内的成功提示和剪贴板内容，尚未验证在公众号后台粘贴、手机端显示或实际发布。
 
-## 配乐和二次混音
+## 能核对哪些结果
 
-原工程生成原创 120 BPM 轻电子/Future Garage-like 音乐；首尾三音 motif，数学段减少鼓点，Mermaid 切分节奏，代码段短打击乐，片尾简化合成器/和弦。音乐不是后贴无差别 BGM，而按画面节奏分段。48 kHz 分轨；以语音包络控制 ducking，并在中置声道削减冲突的中频，保留人声可懂度。用户反馈音乐太小后：约 +4.5 dB 有旁白、+6 dB 长停顿；全片 K-weighted 音乐增益原报告为 +5.06 dB，口播区 +4.43 dB、长间隙 +5.96 dB。产品名和关键短语附近仍保留额外衰减，VO/FX 原分轨不变，峰值保护可作用于最终 bus。通过 `-c:v copy` 复用视频流，不重渲染画面；原报告视频流匹配、字幕 byte-for-byte 匹配。最终实测 -14.8 LUFS integrated、-1.9 dBTP、LRA 1.5 LU。原报告 active-speech median lead 8.4 dB，同时个别片段局部最小值为负，不宜只依赖中位数判断语音清晰；听评应保留为 QA 项。
-
-## 边界和经验
-
-实际公众号后台未访问，未验证真实粘贴或移动端兼容，未发布；图像是 WeChat-ready preview。未展示完整英文 UI、在线 AI 翻译和 X Thread 生成。原工程有功能说明、实际复制成功和预览，不能外推。最终片尾有免费排版/开源说明和正确产品 URL。当前案例非常适合确定性 Coding Agent，不自动证明其能生成真实电影表演、人物动作或实拍素材。抽象出来的 Skill 应支持这些产品的策划，但执行要经过能力和素材 gate。
-
-## 验收状态
-
-本次直接检查：实际媒体流规格、47 秒、最终抽帧、媒体哈希、响度与峰值；另用随包 QA scripts 做结构/媒体检查。源工程报告：QR 三次读取、原版视频流一致、SRT 一致、VO/FX 未主控分轨一致、完整解码成功。没有独立获取前一版 MP4 做视频流对比，没有主观完整听评/连续播放、重现外部 WeChat 发布或从零复渲染。参见 `qa-current.json` 和 `timeline-validation.json` 的机械检测结果。
+- **仓库内可复查**　[时间轴检查](timeline-validation.json)记录了 30 fps、1410 帧和 9 个连续镜头。可以按[使用指南](../../docs/usage.md#可复现的检查)重新运行结构检查。
+- **成片检测记录**　[媒体报告](qa-current.json)显示原片为 1920 × 1080，音视频均为 47 秒，完整解码通过，综合响度为 −14.8 LUFS，真峰值为 −1.9 dBTP。[制作方记录](original-verification.txt)显示二维码抽检 3 次均可读取。
+- **检查范围**　简报按成片整理，时间轴从制作工程重建。仓库提供 12 张抽帧，未附原 MP4 或完整渲染工程。尚未独立完成全片连续观看和听评。

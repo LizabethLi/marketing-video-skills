@@ -8,7 +8,7 @@
 
 ![Markdown to WeChat 宣传片的 12 个画面，依次展示公式、图表、代码、排版和复制操作](examples/markdown-to-wechat/final-contact-sheet.jpg)
 
-[Markdown to WeChat](examples/markdown-to-wechat/) 用同一篇 Attention 文章展示公式、Mermaid 和代码。剪辑从 75 秒缩到 47 秒，三个核心镜头保留了 25 秒，片尾留了 4 秒给观众扫码。
+在这支 47 秒的 [Markdown to WeChat 宣传片](examples/markdown-to-wechat/case-study.md)里，观众用 25 秒看完同一篇 Attention 文章中的公式、Mermaid 图表和代码，片尾有 4 秒可以扫码体验。
 
 ## 第一次使用
 
@@ -39,6 +39,8 @@ npx skills add LizabethLi/marketing-video-skills
 完成后，打开 `runs/csv-demo/production-brief.md`，检查观众能否看懂哪条记录变了。再看 `timeline.json` 与 `asset-manifest.json`，确认镜头有对应的取材计划。
 
 ### 3. 换成自己的产品
+
+告诉 Agent 你想做多长的视频，它会直接按这个时长安排分镜。
 
 ```text
 使用 $marketing-video-pipeline，为 [产品网址或仓库] 制作 30 秒横屏宣传片。
@@ -71,7 +73,7 @@ python3 skills/video-creative-reviewer/scripts/validate_timeline.py \
   --assets examples/markdown-to-wechat/asset-manifest.json
 ```
 
-预期为 `pass`，47 秒、1410 帧、9 个场景、18 段旁白和 20 条字幕。这个结果只覆盖结构检查。示例含原始 75 秒简报、终版重建时间轴、双语演示文章、抽帧及历史验证记录，未附原 MP4 和完整渲染工程。
+预期为 `pass`，47 秒、1410 帧、9 个场景、18 段旁白和 20 条字幕。这个结果只覆盖结构检查。示例包含按成片整理的[制作简报](examples/markdown-to-wechat/production-brief.md)和[时间轴](examples/markdown-to-wechat/timeline.json)，另附双语演示文章、抽帧和质检记录。仓库未附原 MP4 和完整渲染工程。
 
 [查看成片检测命令、改片提示词和排错方法](docs/usage.md) · [交接文件规范](skills/marketing-video-pipeline/references/handoff-contract.md) · [建议的跨产品测试](tests/smoke-scenarios.md)
 

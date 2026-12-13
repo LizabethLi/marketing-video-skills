@@ -1,8 +1,12 @@
 # Editorial patterns
 
-## Compress by intent, not ratio
+## Shortening an existing video on request
 
-Create a before/after allocation with coverage and purpose for each scene. Typical order: cut repeated explanation → remove dead air/long transitions → communicate with visuals → tighten VO → condense secondary capabilities → trim core shots only if still readable. Compare total time and core-feature time fraction. For a 75→47 s edit, a 37% reduction in total runtime does not mean a 37% cut of every scene. Preserve the main evidence and CTA. Each target language has distinct natural pace. As a draft only, English short-form narration might be roughly 125–155 words/min with pauses, depending on technical density; fit actual recordings and choose human-readable captions, not a universal speed threshold.
+When a shorter cut is requested, review the purpose of each scene. Remove repetition and dead air, let the visuals carry details, tighten the spoken script and condense secondary features. Check that the main evidence remains readable and the CTA stays visible long enough to act on. Compare scene timings if useful for the review.
+
+## Narration pace
+
+Each language has a distinct natural pace. For a draft, English short-form narration might run roughly 125–155 words per minute with pauses, depending on technical density. Fit the actual recordings and allow time to read captions.
 
 ## Phrase workflow
 
