@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "version": "47s-mix2-reconstructed-from-source",
+  "duration_seconds": 47.0,
+  "frames": 1410,
+  "scenes": 9,
+  "narration_segments": 18,
+  "caption_cues": 20,
+  "issues": [],
+  "limits": "Structure only; not evidence, asset existence, visual readability, speech or creative QA."
+}

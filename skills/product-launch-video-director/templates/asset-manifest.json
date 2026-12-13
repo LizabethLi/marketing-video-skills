@@ -1,0 +1,34 @@
+{
+  "version": "draft",
+  "assets": [
+    {
+      "id": "demo-result",
+      "kind": "product-ui",
+      "status": "planned",
+      "source": "[product URL/version]",
+      "capture": "Load demo input and capture verified rendered result.",
+      "license": "Confirm permission",
+      "fallback": "Show only available product preview, label it honestly."
+    },
+    {
+      "id": "cta",
+      "kind": "graphic",
+      "status": "planned",
+      "source": "[confirmed destination]",
+      "capture": "Build text from verified URL.",
+      "license": "Project brand assets",
+      "fallback": "Text URL instead of QR"
+    }
+  ],
+  "claims": [
+    {
+      "id": "hero",
+      "text": "[specific capability]",
+      "status": "planned",
+      "evidence": [
+        "demo-result"
+      ],
+      "boundary": "No claim beyond observed output."
+    }
+  ]
+}

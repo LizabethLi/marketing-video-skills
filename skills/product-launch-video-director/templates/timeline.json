@@ -1,0 +1,74 @@
+{
+  "version": "draft",
+  "fps": 30,
+  "duration_frames": 300,
+  "width": 1920,
+  "height": 1080,
+  "scenes": [
+    {
+      "id": "hook",
+      "start_frame": 0,
+      "end_frame": 90,
+      "objective": "Establish value",
+      "feature_ids": [
+        "hero"
+      ],
+      "asset_ids": [
+        "demo-result"
+      ],
+      "visual": "Show actual result. Hold for readability.",
+      "screen_copy": "[specific value]",
+      "acceptance": [
+        "Output recognizable and true"
+      ]
+    },
+    {
+      "id": "proof",
+      "start_frame": 90,
+      "end_frame": 240,
+      "objective": "Demonstrate workflow",
+      "feature_ids": [
+        "hero"
+      ],
+      "asset_ids": [
+        "demo-result"
+      ],
+      "visual": "Show verified input to output.",
+      "screen_copy": "[specific evidence]",
+      "acceptance": [
+        "Visible proof matches input"
+      ]
+    },
+    {
+      "id": "end",
+      "start_frame": 240,
+      "end_frame": 300,
+      "objective": "CTA",
+      "feature_ids": [],
+      "asset_ids": [
+        "cta"
+      ],
+      "visual": "Stable, readable CTA",
+      "screen_copy": "[URL]",
+      "acceptance": [
+        "Correct URL"
+      ]
+    }
+  ],
+  "narration_segments": [
+    {
+      "id": "hook-line",
+      "scene_id": "hook",
+      "start_frame": 10,
+      "end_frame": 75,
+      "text": "[estimated phrase]"
+    }
+  ],
+  "captions": [
+    {
+      "start_frame": 10,
+      "end_frame": 80,
+      "text": "[estimated phrase]"
+    }
+  ]
+}

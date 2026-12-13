@@ -1,0 +1,436 @@
+{
+  "version": "47s-mix2-reconstructed-from-source",
+  "fps": 30,
+  "duration_frames": 1410,
+  "width": 1920,
+  "height": 1080,
+  "scenes": [
+    {
+      "id": "hook",
+      "start_frame": 0,
+      "end_frame": 90,
+      "objective": "Hook: show three technical outputs immediately",
+      "feature_ids": [
+        "math",
+        "mermaid",
+        "code"
+      ],
+      "asset_ids": [
+        "formula",
+        "diagram",
+        "code"
+      ],
+      "visual": "Three real result closeups with one word each.",
+      "screen_copy": "Math. / Diagrams. / Code.",
+      "acceptance": [
+        "Compare actual captured output and final sample; retain evidence and readability."
+      ]
+    },
+    {
+      "id": "reveal",
+      "start_frame": 90,
+      "end_frame": 210,
+      "objective": "Reveal product and audience",
+      "feature_ids": [
+        "math",
+        "mermaid",
+        "code"
+      ],
+      "asset_ids": [
+        "ui-full"
+      ],
+      "visual": "Show real full editor + preview.",
+      "screen_copy": "Markdown to WeChat",
+      "acceptance": [
+        "Compare actual captured output and final sample; retain evidence and readability."
+      ]
+    },
+    {
+      "id": "math",
+      "start_frame": 210,
+      "end_frame": 540,
+      "objective": "Hero feature 1: math proof",
+      "feature_ids": [
+        "math"
+      ],
+      "asset_ids": [
+        "formula",
+        "article"
+      ],
+      "visual": "Show inline and LaTeX source→actual result, aligned equations and matrix; hold each proof.",
+      "screen_copy": "Math, beautifully rendered.",
+      "acceptance": [
+        "Compare actual captured output and final sample; retain evidence and readability."
+      ]
+    },
+    {
+      "id": "diagrams",
+      "start_frame": 540,
+      "end_frame": 780,
+      "objective": "Hero feature 2: Mermaid proof",
+      "feature_ids": [
+        "mermaid"
+      ],
+      "asset_ids": [
+        "diagram",
+        "article"
+      ],
+      "visual": "Reveal actual graph from source; model architecture and agent workflow.",
+      "screen_copy": "Turn logic into visuals.",
+      "acceptance": [
+        "Compare actual captured output and final sample; retain evidence and readability."
+      ]
+    },
+    {
+      "id": "code",
+      "start_frame": 780,
+      "end_frame": 960,
+      "objective": "Hero feature 3: code proof",
+      "feature_ids": [
+        "code"
+      ],
+      "asset_ids": [
+        "code"
+      ],
+      "visual": "Show real code block with readable highlighting.",
+      "screen_copy": "Code, with clarity.",
+      "acceptance": [
+        "Compare actual captured output and final sample; retain evidence and readability."
+      ]
+    },
+    {
+      "id": "style",
+      "start_frame": 960,
+      "end_frame": 1110,
+      "objective": "Supporting features: templates, colors, bilingual content",
+      "feature_ids": [
+        "style",
+        "bilingual"
+      ],
+      "asset_ids": [
+        "templates",
+        "english"
+      ],
+      "visual": "Show actual template/color UI and offline English demo in product.",
+      "screen_copy": "Your content. Your style.",
+      "acceptance": [
+        "Compare actual captured output and final sample; retain evidence and readability."
+      ]
+    },
+    {
+      "id": "copy",
+      "start_frame": 1110,
+      "end_frame": 1200,
+      "objective": "Product proof, verified copy only",
+      "feature_ids": [
+        "copy"
+      ],
+      "asset_ids": [
+        "copied"
+      ],
+      "visual": "Show real copied state; label WeChat-ready preview, no external publish claim.",
+      "screen_copy": "Preview. Copy. Paste.",
+      "acceptance": [
+        "Compare actual captured output and final sample; retain evidence and readability."
+      ]
+    },
+    {
+      "id": "channels",
+      "start_frame": 1200,
+      "end_frame": 1290,
+      "objective": "Mention secondary channels",
+      "feature_ids": [
+        "channels"
+      ],
+      "asset_ids": [
+        "channel-previews"
+      ],
+      "visual": "Show actual local previews for three channels.",
+      "screen_copy": "And beyond WeChat.",
+      "acceptance": [
+        "Compare actual captured output and final sample; retain evidence and readability."
+      ]
+    },
+    {
+      "id": "end",
+      "start_frame": 1290,
+      "end_frame": 1410,
+      "objective": "Brand and CTA",
+      "feature_ids": [],
+      "asset_ids": [
+        "cta"
+      ],
+      "visual": "Stable product URL and QR.",
+      "screen_copy": "Made for Researchers & Engineers.",
+      "acceptance": [
+        "Compare actual captured output and final sample; retain evidence and readability."
+      ]
+    }
+  ],
+  "narration_segments": [
+    {
+      "id": "math",
+      "scene_id": "hook",
+      "start_frame": 2,
+      "end_frame": 22,
+      "text": "Math.",
+      "audio_path_in_original_source": "assets/audio/voice/math.wav",
+      "measured_duration_seconds": 0.66412
+    },
+    {
+      "id": "graph",
+      "scene_id": "hook",
+      "start_frame": 32,
+      "end_frame": 57,
+      "text": "Diagrams.",
+      "audio_path_in_original_source": "assets/audio/voice/graph.wav",
+      "measured_duration_seconds": 0.85308
+    },
+    {
+      "id": "code",
+      "scene_id": "hook",
+      "start_frame": 62,
+      "end_frame": 80,
+      "text": "Code.",
+      "audio_path_in_original_source": "assets/audio/voice/code.wav",
+      "measured_duration_seconds": 0.62158
+    },
+    {
+      "id": "meet",
+      "scene_id": "reveal",
+      "start_frame": 94,
+      "end_frame": 142,
+      "text": "Meet Markdown to WeChat.",
+      "audio_path_in_original_source": "assets/audio/voice/meet.wav",
+      "measured_duration_seconds": 1.58787
+    },
+    {
+      "id": "tag",
+      "scene_id": "reveal",
+      "start_frame": 152,
+      "end_frame": 199,
+      "text": "Built for technical writing.",
+      "audio_path_in_original_source": "assets/audio/voice/tag.wav",
+      "measured_duration_seconds": 1.56142
+    },
+    {
+      "id": "inline",
+      "scene_id": "math",
+      "start_frame": 214,
+      "end_frame": 293,
+      "text": "From inline symbols to complex equations,",
+      "audio_path_in_original_source": "assets/audio/voice/inline.wav",
+      "measured_duration_seconds": 2.64808
+    },
+    {
+      "id": "latex",
+      "scene_id": "math",
+      "start_frame": 298,
+      "end_frame": 347,
+      "text": "write your math in LaTeX.",
+      "audio_path_in_original_source": "assets/audio/voice/latex.wav",
+      "measured_duration_seconds": 1.62379
+    },
+    {
+      "id": "types",
+      "scene_id": "math",
+      "start_frame": 382,
+      "end_frame": 460,
+      "text": "Fractions, matrices, and aligned equations",
+      "audio_path_in_original_source": "assets/audio/voice/types.wav",
+      "measured_duration_seconds": 2.59571
+    },
+    {
+      "id": "article",
+      "scene_id": "math",
+      "start_frame": 471,
+      "end_frame": 531,
+      "text": "render beautifully in your article.",
+      "audio_path_in_original_source": "assets/audio/voice/article.wav",
+      "measured_duration_seconds": 2.02371
+    },
+    {
+      "id": "mermaid",
+      "scene_id": "diagrams",
+      "start_frame": 548,
+      "end_frame": 643,
+      "text": "Turn a few lines of Mermaid into model architectures,",
+      "audio_path_in_original_source": "assets/audio/voice/mermaid.wav",
+      "measured_duration_seconds": 3.17446
+    },
+    {
+      "id": "workflow",
+      "scene_id": "diagrams",
+      "start_frame": 677,
+      "end_frame": 752,
+      "text": "algorithm flows, and agent workflows.",
+      "audio_path_in_original_source": "assets/audio/voice/workflow.wav",
+      "measured_duration_seconds": 2.51183
+    },
+    {
+      "id": "share",
+      "scene_id": "code",
+      "start_frame": 793,
+      "end_frame": 915,
+      "text": "Share your implementation with clean indentation and syntax highlighting.",
+      "audio_path_in_original_source": "assets/audio/voice/share.wav",
+      "measured_duration_seconds": 4.05354
+    },
+    {
+      "id": "style",
+      "scene_id": "style",
+      "start_frame": 968,
+      "end_frame": 1051,
+      "text": "Choose your template. Set your brand color.",
+      "audio_path_in_original_source": "assets/audio/voice/style.wav",
+      "measured_duration_seconds": 2.75683
+    },
+    {
+      "id": "lang",
+      "scene_id": "style",
+      "start_frame": 1057,
+      "end_frame": 1105,
+      "text": "Write in Chinese or English.",
+      "audio_path_in_original_source": "assets/audio/voice/lang.wav",
+      "measured_duration_seconds": 1.60667
+    },
+    {
+      "id": "paste",
+      "scene_id": "copy",
+      "start_frame": 1115,
+      "end_frame": 1174,
+      "text": "Preview. Copy. Paste into WeChat.",
+      "audio_path_in_original_source": "assets/audio/voice/paste.wav",
+      "measured_duration_seconds": 1.96417
+    },
+    {
+      "id": "beyond",
+      "scene_id": "channels",
+      "start_frame": 1202,
+      "end_frame": 1284,
+      "text": "Also for Substack, LinkedIn, and X.",
+      "audio_path_in_original_source": "assets/audio/voice/beyond.wav",
+      "measured_duration_seconds": 2.72538
+    },
+    {
+      "id": "brand",
+      "scene_id": "end",
+      "start_frame": 1294,
+      "end_frame": 1335,
+      "text": "Markdown to WeChat.",
+      "audio_path_in_original_source": "assets/audio/voice/brand.wav",
+      "measured_duration_seconds": 1.38221
+    },
+    {
+      "id": "tagline",
+      "scene_id": "end",
+      "start_frame": 1345,
+      "end_frame": 1404,
+      "text": "Made for researchers and engineers.",
+      "audio_path_in_original_source": "assets/audio/voice/tagline.wav",
+      "measured_duration_seconds": 1.95646
+    }
+  ],
+  "captions": [
+    {
+      "start_frame": 1,
+      "end_frame": 30,
+      "text": "Math."
+    },
+    {
+      "start_frame": 30,
+      "end_frame": 60,
+      "text": "Diagrams."
+    },
+    {
+      "start_frame": 60,
+      "end_frame": 88,
+      "text": "Code."
+    },
+    {
+      "start_frame": 92,
+      "end_frame": 149,
+      "text": "Meet Markdown to WeChat."
+    },
+    {
+      "start_frame": 150,
+      "end_frame": 206,
+      "text": "Built for technical writing."
+    },
+    {
+      "start_frame": 212,
+      "end_frame": 296,
+      "text": "From inline symbols to complex equations,"
+    },
+    {
+      "start_frame": 296,
+      "end_frame": 354,
+      "text": "write your math in LaTeX."
+    },
+    {
+      "start_frame": 380,
+      "end_frame": 467,
+      "text": "Fractions, matrices, and aligned equations"
+    },
+    {
+      "start_frame": 469,
+      "end_frame": 539,
+      "text": "render beautifully in your article."
+    },
+    {
+      "start_frame": 546,
+      "end_frame": 650,
+      "text": "Turn a few lines of Mermaid into model architectures,"
+    },
+    {
+      "start_frame": 675,
+      "end_frame": 759,
+      "text": "algorithm flows, and agent workflows."
+    },
+    {
+      "start_frame": 791,
+      "end_frame": 838,
+      "text": "Share your implementation"
+    },
+    {
+      "start_frame": 838,
+      "end_frame": 922,
+      "text": "with clean indentation and syntax highlighting."
+    },
+    {
+      "start_frame": 966,
+      "end_frame": 1016,
+      "text": "Choose your template."
+    },
+    {
+      "start_frame": 1016,
+      "end_frame": 1055,
+      "text": "Set your brand color."
+    },
+    {
+      "start_frame": 1055,
+      "end_frame": 1110,
+      "text": "Write in Chinese or English."
+    },
+    {
+      "start_frame": 1113,
+      "end_frame": 1181,
+      "text": "Preview. Copy. Paste into WeChat."
+    },
+    {
+      "start_frame": 1201,
+      "end_frame": 1290,
+      "text": "Also for Substack, LinkedIn, and X."
+    },
+    {
+      "start_frame": 1292,
+      "end_frame": 1342,
+      "text": "Markdown to WeChat."
+    },
+    {
+      "start_frame": 1343,
+      "end_frame": 1410,
+      "text": "Made for researchers and engineers."
+    }
+  ]
+}

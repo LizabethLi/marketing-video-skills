@@ -1,0 +1,80 @@
+1
+00:00:00,033 --> 00:00:01,000
+Math.
+
+2
+00:00:01,000 --> 00:00:02,000
+Diagrams.
+
+3
+00:00:02,000 --> 00:00:02,933
+Code.
+
+4
+00:00:03,067 --> 00:00:04,967
+Meet Markdown to WeChat.
+
+5
+00:00:05,000 --> 00:00:06,867
+Built for technical writing.
+
+6
+00:00:07,067 --> 00:00:09,867
+From inline symbols to complex equations,
+
+7
+00:00:09,867 --> 00:00:11,800
+write your math in LaTeX.
+
+8
+00:00:12,667 --> 00:00:15,567
+Fractions, matrices, and aligned equations
+
+9
+00:00:15,633 --> 00:00:17,967
+render beautifully in your article.
+
+10
+00:00:18,200 --> 00:00:21,667
+Turn a few lines of Mermaid into model architectures,
+
+11
+00:00:22,500 --> 00:00:25,300
+algorithm flows, and agent workflows.
+
+12
+00:00:26,367 --> 00:00:27,933
+Share your implementation
+
+13
+00:00:27,933 --> 00:00:30,733
+with clean indentation and syntax highlighting.
+
+14
+00:00:32,200 --> 00:00:33,867
+Choose your template.
+
+15
+00:00:33,867 --> 00:00:35,167
+Set your brand color.
+
+16
+00:00:35,167 --> 00:00:37,000
+Write in Chinese or English.
+
+17
+00:00:37,100 --> 00:00:39,367
+Preview. Copy. Paste into WeChat.
+
+18
+00:00:40,033 --> 00:00:43,000
+Also for Substack, LinkedIn, and X.
+
+19
+00:00:43,067 --> 00:00:44,733
+Markdown to WeChat.
+
+20
+00:00:44,767 --> 00:00:47,000
+Made for researchers and engineers.
+

@@ -1,0 +1,190 @@
+{
+  "version": "case-evidence-summary",
+  "assets": [
+    {
+      "id": "ui-full",
+      "kind": "product-ui",
+      "status": "verified",
+      "source": "Original pinned official product build at ac2393aa12d6681637eddf56143d15589d1ecfad, captured 2026-12-12; original archive markdown-to-wechat-47s-mix2-source.zip (not bundled).",
+      "original_path": "assets/ui/full.png",
+      "evidence_note": "Editor and preview",
+      "distribution": "Original asset not bundled; final-contact-sheet.jpg contains sampled final video frames.",
+      "license": "Product repo README reports MIT; original asset rights and project permission apply."
+    },
+    {
+      "id": "formula",
+      "kind": "product-ui",
+      "status": "verified",
+      "source": "Original pinned official product build at ac2393aa12d6681637eddf56143d15589d1ecfad, captured 2026-12-12; original archive markdown-to-wechat-47s-mix2-source.zip (not bundled).",
+      "original_path": "assets/ui/display.png",
+      "evidence_note": "High-resolution formula rendering; additional examples in article.png",
+      "distribution": "Original asset not bundled; final-contact-sheet.jpg contains sampled final video frames.",
+      "license": "Product repo README reports MIT; original asset rights and project permission apply."
+    },
+    {
+      "id": "article",
+      "kind": "product-ui",
+      "status": "verified",
+      "source": "Original pinned official product build at ac2393aa12d6681637eddf56143d15589d1ecfad, captured 2026-12-12; original archive markdown-to-wechat-47s-mix2-source.zip (not bundled).",
+      "original_path": "assets/ui/article.png",
+      "evidence_note": "Full article including 8 math SVGs and two diagrams per original readiness checks",
+      "distribution": "Original asset not bundled; final-contact-sheet.jpg contains sampled final video frames.",
+      "license": "Product repo README reports MIT; original asset rights and project permission apply."
+    },
+    {
+      "id": "diagram",
+      "kind": "product-ui",
+      "status": "verified",
+      "source": "Original pinned official product build at ac2393aa12d6681637eddf56143d15589d1ecfad, captured 2026-12-12; original archive markdown-to-wechat-47s-mix2-source.zip (not bundled).",
+      "original_path": "assets/ui/article.png",
+      "evidence_note": "Mermaid diagrams in actual article",
+      "distribution": "Original asset not bundled; final-contact-sheet.jpg contains sampled final video frames.",
+      "license": "Product repo README reports MIT; original asset rights and project permission apply."
+    },
+    {
+      "id": "code",
+      "kind": "product-ui",
+      "status": "verified",
+      "source": "Original pinned official product build at ac2393aa12d6681637eddf56143d15589d1ecfad, captured 2026-12-12; original archive markdown-to-wechat-47s-mix2-source.zip (not bundled).",
+      "original_path": "assets/ui/article.png",
+      "evidence_note": "Actual syntax-highlighted Python in article",
+      "distribution": "Original asset not bundled; final-contact-sheet.jpg contains sampled final video frames.",
+      "license": "Product repo README reports MIT; original asset rights and project permission apply."
+    },
+    {
+      "id": "templates",
+      "kind": "product-ui",
+      "status": "verified",
+      "source": "Original pinned official product build at ac2393aa12d6681637eddf56143d15589d1ecfad, captured 2026-12-12; original archive markdown-to-wechat-47s-mix2-source.zip (not bundled).",
+      "original_path": "assets/ui/research.png",
+      "evidence_note": "Template and theme switch; additional palette/green states in original archive",
+      "distribution": "Original asset not bundled; final-contact-sheet.jpg contains sampled final video frames.",
+      "license": "Product repo README reports MIT; original asset rights and project permission apply."
+    },
+    {
+      "id": "english",
+      "kind": "product-ui",
+      "status": "verified",
+      "source": "Original pinned official product build at ac2393aa12d6681637eddf56143d15589d1ecfad, captured 2026-12-12; original archive markdown-to-wechat-47s-mix2-source.zip (not bundled).",
+      "original_path": "assets/ui/english.png",
+      "evidence_note": "Offline English demo loaded into product; no live AI translation",
+      "distribution": "Original asset not bundled; final-contact-sheet.jpg contains sampled final video frames.",
+      "license": "Product repo README reports MIT; original asset rights and project permission apply."
+    },
+    {
+      "id": "copied",
+      "kind": "product-ui",
+      "status": "verified",
+      "source": "Original pinned official product build at ac2393aa12d6681637eddf56143d15589d1ecfad, captured 2026-12-12; original archive markdown-to-wechat-47s-mix2-source.zip (not bundled).",
+      "original_path": "assets/ui/copied.png",
+      "evidence_note": "Actual copy status; clipboard HTML and plain text; no external publish",
+      "distribution": "Original asset not bundled; final-contact-sheet.jpg contains sampled final video frames.",
+      "license": "Product repo README reports MIT; original asset rights and project permission apply."
+    },
+    {
+      "id": "channel-previews",
+      "kind": "product-ui",
+      "status": "verified",
+      "source": "Original pinned official product build at ac2393aa12d6681637eddf56143d15589d1ecfad, captured 2026-12-12; original archive markdown-to-wechat-47s-mix2-source.zip (not bundled).",
+      "original_path": "assets/ui/substack.png",
+      "evidence_note": "Substack, LinkedIn, X local previews in original source",
+      "distribution": "Original asset not bundled; final-contact-sheet.jpg contains sampled final video frames.",
+      "license": "Product repo README reports MIT; original asset rights and project permission apply."
+    },
+    {
+      "id": "cta",
+      "kind": "graphic",
+      "status": "verified",
+      "source": "Original pinned official product build at ac2393aa12d6681637eddf56143d15589d1ecfad, captured 2026-12-12; original archive markdown-to-wechat-47s-mix2-source.zip (not bundled).",
+      "original_path": "reference/cover.png",
+      "evidence_note": "Original final brand/URL and QR verified by producer",
+      "distribution": "Original asset not bundled; final-contact-sheet.jpg contains sampled final video frames.",
+      "license": "Product repo README reports MIT; original asset rights and project permission apply."
+    }
+  ],
+  "claims": [
+    {
+      "id": "math",
+      "text": "Render inline and complex LaTeX",
+      "status": "verified",
+      "evidence": [
+        "formula",
+        "article"
+      ],
+      "boundary": "Verified in product, external WeChat compatibility untested."
+    },
+    {
+      "id": "mermaid",
+      "text": "Render Mermaid model/agent workflows",
+      "status": "verified",
+      "evidence": [
+        "diagram"
+      ],
+      "boundary": "Verified in product."
+    },
+    {
+      "id": "code",
+      "text": "Render syntax-highlighted code",
+      "status": "verified",
+      "evidence": [
+        "code"
+      ],
+      "boundary": "Verified in product."
+    },
+    {
+      "id": "style",
+      "text": "Select template and theme color",
+      "status": "verified",
+      "evidence": [
+        "templates"
+      ],
+      "boundary": "Preset color switch shown; do not infer unsupported custom behavior."
+    },
+    {
+      "id": "bilingual",
+      "text": "Render Chinese or English written content",
+      "status": "verified",
+      "evidence": [
+        "english"
+      ],
+      "boundary": "English demo pretranslated offline; full English UI and live AI translation not demonstrated."
+    },
+    {
+      "id": "copy",
+      "text": "Copy formatted WeChat-ready output",
+      "status": "verified",
+      "evidence": [
+        "copied"
+      ],
+      "boundary": "Actual copy status and clipboard formats per capture; no login, paste or publishing to external WeChat verified."
+    },
+    {
+      "id": "channels",
+      "text": "Local previews for Substack, LinkedIn and X",
+      "status": "verified",
+      "evidence": [
+        "channel-previews"
+      ],
+      "boundary": "No automatic posting or AI Thread generation tested."
+    }
+  ],
+  "capture_metadata_summary": {
+    "commit": "ac2393aa12d6681637eddf56143d15589d1ecfad",
+    "src": "https://lizabethli.github.io/markdown-to-wechat-converter/",
+    "utc": "2026-12-12T06:34:16.429305+00:00",
+    "html": "b2987d74d53f5c9e957ad1e964fa1129516edbfc5813988e89b89b592fa9a7dc",
+    "browser": "138.0.7204.0",
+    "dependencies": {
+      "tex-svg.js": "d4295dc33744836935c1399feece5159577b34c5c8ffb9f1c6324cd82e03a882",
+      "mermaid.min.js": "61b335a46df05a7ce1c98378f60e5f3e77a7fb608a1056997e8a649304a936d6",
+      "highlight.min.js": "837a6fa5b0c736b52bbde2b2b6190f305da3fc9ed41681db5321507057b5c846"
+    },
+    "copy": "✅ 已复制",
+    "formats": [
+      [
+        "text/plain",
+        "text/html"
+      ]
+    ]
+  }
+}

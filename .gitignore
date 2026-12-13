@@ -1,0 +1,27 @@
+# Local video production, renders and recordings
+/runs/
+/out/
+/renders/
+/recordings/
+/.local-git/
+*.mp4
+*.mov
+*.wav
+*.aiff
+
+# Machine-specific state and credentials
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.gstack/
+.playwright/
+playwright-report/
+node_modules/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/

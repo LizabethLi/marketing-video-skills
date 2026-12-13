@@ -1,0 +1,33 @@
+markdown-to-wechat-47s-mix2.en.mp4 1920 1080 1410 frames 20 cues, QR 3/3, decoded successfully a4fa1852039281c7e8f57138b14525745f08f6904b423c4670220d3f5abfc0c7
+
+Integrated loudness:
+    I:         -14.8 LUFS
+    Threshold: -24.9 LUFS
+
+  Loudness range:
+    LRA:         1.5 LU
+    Threshold: -34.9 LUFS
+    LRA low:   -15.5 LUFS
+    LRA high:  -14.0 LUFS
+
+  True peak:
+    Peak:       -1.9 dBFS
+
+Video bitstream matched: True SHA256=593d928c93aa0309ccf29d1574105dc9a0b97ba016480eb8825337e6a4979074
+SRT byte-for-byte match
+00-03  VO -16.2   music -23.4   speech lead over music+fx min / median  1.0 /  8.5 dB
+03-07  VO -15.9   music -23.8   speech lead over music+fx min / median  1.9 /  8.6 dB
+07-18  VO -15.7   music -22.2   speech lead over music+fx min / median  1.1 /  9.1 dB
+18-26  VO -16.2   music -20.1   speech lead over music+fx min / median -1.9 /  7.6 dB
+26-32  VO -16.4   music -19.5   speech lead over music+fx min / median -0.3 /  8.6 dB
+32-37  VO -15.4   music -22.5   speech lead over music+fx min / median -2.3 /  8.2 dB
+37-40  VO -16.6   music -21.9   speech lead over music+fx min / median -0.8 /  8.5 dB
+40-43  VO -15.2   music -23.6   speech lead over music+fx min / median -0.5 /  8.3 dB
+43-47  VO -15.6   music -23.9   speech lead over music+fx min / median  0.8 /  8.6 dB
+Speech lead during active narration, programme median 8.4 dB
+Maximum peak control 1.01 dB
+fx.wav Identical unmastered stem
+narration.wav Identical unmastered stem
+full K-weighted difference 5.06 dB
+spoken K-weighted difference 4.43 dB
+long gaps K-weighted difference 5.96 dB

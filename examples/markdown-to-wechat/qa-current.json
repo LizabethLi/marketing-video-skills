@@ -1,0 +1,42 @@
+{
+  "video": "markdown-to-wechat-47s-mix2.en.mp4",
+  "duration_seconds": 47.0,
+  "video_stream": {
+    "codec_name": "h264",
+    "pix_fmt": "yuv420p",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "nb_frames": "1410",
+    "duration": "47.000000"
+  },
+  "audio_stream": {
+    "codec_name": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "47.000000"
+  },
+  "checks": {
+    "video_present": "pass",
+    "audio_present": "pass",
+    "target_duration": "pass",
+    "width": "pass",
+    "height": "pass",
+    "fps": "pass",
+    "frame_count": "pass",
+    "audio_video_duration_match": "pass",
+    "srt_structure": "pass",
+    "decode": "pass",
+    "loudness_measured": "pass"
+  },
+  "srt_cues": 20,
+  "loudness": {
+    "integrated_lufs": -14.8,
+    "true_peak_dbtp": -1.9,
+    "lra_lu": 1.5
+  },
+  "status": "pass",
+  "issues": [],
+  "limits": "Mechanical checks only; no certification of product facts, aesthetics, voice intelligibility, subtitle parity with speech, or reproducibility. Compare SRT/stem hashes separately."
+}
